@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Airport Band | Airport Community Schools</title>
+    <meta name="description" content="The home of Airport Band — music, tradition, and JET pride in Carleton, Michigan.">
+    <style>
+        :root {
+            --navy: #071a35;
+            --blue: #102d55;
+            --gold: #f2b632;
+            --cream: #f7f5ef;
+            --ink: #132238
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial,Helvetica,sans-serif;
+            color: var(--ink);
+            background: var(--cream)
+        }
+
+        header {
+            background: rgba(5,20,42,.96);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            border-bottom: 3px solid var(--gold)
+        }
+
+        .nav {
+            max-width: 1180px;
+            margin: auto;
+            padding: 15px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .brand {
+            font-weight: 900;
+            letter-spacing: 2px;
+            font-size: 20px
+        }
+
+            .brand span {
+                color: var(--gold)
+            }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap
+        }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-size: 13px;
+                font-weight: bold;
+                letter-spacing: 1px
+            }
+
+                nav a:hover {
+                    color: var(--gold)
+                }
+
+        .hero {
+            min-height: 610px;
+            display: flex;
+            align-items: center;
+            color: white;
+            background: linear-gradient(90deg,rgba(4,17,37,.94),rgba(4,17,37,.60),rgba(4,17,37,.18)),url('https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=2000&q=85') center/cover
+        }
+
+        .hero-inner {
+            max-width: 1180px;
+            margin: auto;
+            padding: 90px 22px;
+            width: 100%
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-weight: 800;
+            letter-spacing: 4px;
+            font-size: 13px
+        }
+
+        .hero h1 {
+            font-size: clamp(48px,8vw,92px);
+            line-height: .92;
+            margin: 18px 0;
+            letter-spacing: -3px;
+            text-transform: uppercase
+        }
+
+            .hero h1 em {
+                font-style: normal;
+                color: var(--gold)
+            }
+
+        .hero p {
+            font-size: 19px;
+            line-height: 1.6;
+            max-width: 560px;
+            color: #e1e8f2
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            font-weight: 900;
+            text-decoration: none;
+            padding: 15px 22px;
+            margin-top: 15px;
+            letter-spacing: 1px
+        }
+
+        section {
+            padding: 78px 22px
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: auto
+        }
+
+        .section-tag {
+            color: #a36b00;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase
+        }
+
+        .section-title {
+            font-size: clamp(32px,5vw,48px);
+            margin: 10px 0 18px;
+            color: var(--navy);
+            text-transform: uppercase
+        }
+
+        .intro {
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 760px;
+            color: #536174
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 18px;
+            margin-top: 34px
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-top: 4px solid var(--gold);
+            box-shadow: 0 8px 28px #0a1b3210
+        }
+
+            .card .emoji {
+                font-size: 30px
+            }
+
+            .card h3 {
+                color: var(--navy);
+                margin: 15px 0 8px
+            }
+
+            .card p {
+                color: #5b6675;
+                line-height: 1.6;
+                margin: 0
+            }
+
+        .band {
+            background: var(--navy);
+            color: white
+        }
+
+            .band .section-title {
+                color: white
+            }
+
+            .band .intro {
+                color: #c7d1df
+            }
+
+        .events {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 30px
+        }
+
+        .event {
+            background: #fff;
+            padding: 22px;
+            display: flex;
+            gap: 18px;
+            align-items: center
+        }
+
+        .date {
+            background: var(--navy);
+            color: var(--gold);
+            font-weight: 900;
+            text-align: center;
+            padding: 12px;
+            min-width: 62px
+        }
+
+            .date small {
+                display: block;
+                color: white;
+                font-size: 10px;
+                letter-spacing: 1px
+            }
+
+        .event strong {
+            display: block;
+            color: var(--navy);
+            margin-bottom: 5px
+        }
+
+        .event span {
+            color: #6b7480;
+            font-size: 14px
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 12px;
+            margin-top: 30px
+        }
+
+            .gallery img {
+                width: 100%;
+                height: 230px;
+                object-fit: cover
+            }
+
+                .gallery img:first-child {
+                    height: 472px;
+                    grid-row: span 2
+                }
+
+        .cta {
+            background: linear-gradient(120deg,var(--blue),var(--navy));
+            color: white;
+            text-align: center
+        }
+
+            .cta h2 {
+                font-size: clamp(32px,5vw,52px);
+                margin: 0 0 15px
+            }
+
+            .cta p {
+                color: #d3dce8;
+                line-height: 1.6
+            }
+
+        footer {
+            background: #041124;
+            color: #b8c4d4;
+            padding: 28px 22px;
+            text-align: center;
+            font-size: 13px
+        }
+
+            footer b {
+                color: var(--gold)
+            }
+
+        @media(max-width:720px) {
+            .nav {
+                align-items: flex-start;
+                flex-direction: column
+            }
+
+            nav {
+                gap: 13px
+            }
+
+            .hero {
+                min-height: 540px
+            }
+
+            .cards {
+                grid-template-columns: 1fr
+            }
+
+            .events {
+                grid-template-columns: 1fr
+            }
+
+            .gallery {
+                grid-template-columns: 1fr 1fr
+            }
+
+                .gallery img:first-child {
+                    height: 230px;
+                    grid-row: auto;
+                    grid-column: span 2
+                }
+        }
+    </style>
+</head>
+<body>
+    <header><div class="nav"><div class="brand">AIRPORT <span>BAND</span></div><nav><a href="#about">ABOUT</a><a href="#sections">OUR BAND</a><a href="#events">EVENTS</a><a href="#gallery">GALLERY</a><a href="#join">JOIN US</a></nav></div></header>
+    <main>
+        <div class="hero"><div class="hero-inner"><div class="eyebrow">AIRPORT COMMUNITY SCHOOLS · CARLETON, MICHIGAN</div><h1>MAKE<br>some <em>NOISE.</em></h1><p>One band. One community. A whole lot of JET pride. Welcome to the home of Airport Band.</p><a class="btn" href="#about">DISCOVER AIRPORT BAND ↓</a></div></div>
+        <section id="about"><div class="wrap"><div class="section-tag">More than music</div><h2 class="section-title">The sound of JET pride.</h2><p class="intro">Airport Band brings students together through music, teamwork, dedication, and school spirit. From the first note to the final beat, every musician helps make our sound something special.</p></div></section>
+        <section class="band" id="sections">
+            <div class="wrap">
+                <div class="section-tag">Find your sound</div><h2 class="section-title">Meet the sections.</h2><p class="intro">Every section brings its own energy. Explore the different parts that make a band sound like a band.</p>
+                <div class="cards">
+                    <div class="card"><div class="emoji">🎺</div><h3>Brass</h3><p>Bold melodies, powerful fanfares, and the sound that fills the stands.</p></div>
+                    <div class="card"><div class="emoji">🎷</div><h3>Woodwinds</h3><p>Bright runs, rich harmonies, and musical color in every performance.</p></div>
+                    <div class="card"><div class="emoji">🥁</div><h3>Percussion</h3><p>The heartbeat of the band — keeping the rhythm moving and the energy high.</p></div>
+                    <div class="card"><div class="emoji">🎼</div><h3>Color Guard</h3><p>Movement, expression, and visual storytelling that bring performances to life.</p></div>
+                    <div class="card"><div class="emoji">🎶</div><h3>Concert Band</h3><p>Growing as musicians through challenging music and ensemble performance.</p></div>
+                    <div class="card"><div class="emoji">✈️</div><h3> AIRPORT Spirit</h3><p>Representing Airport with pride, commitment, and community.</p></div>
+                </div><div class="emoji">🎵</div><h3> consert vido </h3><p>This are all of the midschool conserts.</p><div>
+            </div>
+            </div>
+        </section>
+        <section id="events">
+            <div class="wrap">
+                <div class="section-tag">Save the date</div><h2 class="section-title">Band calendar.</h2><p class="intro">Check back for performances, concerts, games, and band community events.</p>
+                <div class="events"><div class="event"><div class="date"><small>DATE</small> TBD</div><div><strong>Upcoming performances</strong><span>Event details will be posted here.</span></div></div><div class="event"><div class="date"><small>DATE</small> TBD</div><div><strong>Concert season</strong><span>Stay tuned for concert announcements.</span></div></div></div>
+            </div>
+        </section>
+        <section id="gallery" style="background:#e9edf2">
+            <div class="wrap">
+                <div class="section-tag">The memories</div><h2 class="section-title">Band in action.</h2><p class="intro">A place for photos and videos from rehearsals, performances, and unforgettable band moments.</p>
+                <div class="gallery"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=900&q=80" alt="Concert crowd"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" alt="Musician performing"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="Live performance"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=80" alt="Stage lights"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="Music festival"></div>
+                <p style="font-size:12px;color:#6b7480"></p>
+            </div>
+        </section>
+        <section class="cta" id="join">
+            <div class="wrap">
+                <div class="section-tag">Be part of it</div><h2>YOUR PLACE IS IN THE BAND.</h2><p>
+                    Interested in joining, supporting the band, or learning more?<br>Reach out to the Airport Community Schools band department.At Darren McCaughan dmccaughan@airportschools.com or
+                    Domenico Santini dsantini@airportschools.com or band@airportschools.com goes to all band techers.
+                </p><a class="btn" href="https://www.airportschools.com/" target="_blank" rel="noopener">AIRPORT SCHOOLS WEBSITE ↗</a>
+            </div>
+        </section>
+    </main><><b>AIRPORT BAND</b> · Airport Community Schools · Carleton, Michigan<br><span></span>
+</body>
+</html>
